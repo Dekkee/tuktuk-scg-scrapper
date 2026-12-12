@@ -4,7 +4,7 @@
  * The frontend UI is bundled by Vite (`npm run build` -> repo-root `/dist`).
  * This small Express app is what actually serves that bundle in production:
  * it is the ENTRYPOINT of packages/frontend/Dockerfile
- * (`node -r ts-node/register server.ts`, EXPOSE 8083) and backs the `frontend`
+ * (`node server.js`, EXPOSE 8083) and backs the `frontend`
  * service in docker-compose.yml. It serves the compiled assets from ../../dist
  * and falls back to dist/index.html for client-side (SPA) routes (`/`, `/card...`).
  *

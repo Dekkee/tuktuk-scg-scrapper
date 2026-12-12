@@ -21,6 +21,6 @@
         "ignore": [
             "./**/*.spec.ts"
         ],
-        "exec": "ts-node ./server.ts"
+        "exec": "tsx ./server.ts"
     }
 }
