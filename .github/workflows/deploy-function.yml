@@ -38,16 +38,13 @@ jobs:
                   folder-id: ${{ secrets.YC_FOLDER_ID }}
                   function-name: scryfall-index-updater
                   runtime: nodejs22
-                  # Building the full Scryfall all_cards FlexSearch index in memory needs
-                  # ~8 GB heap (cf. the update-index script's --max_old_space_size=8192);
-                  # 2 GB OOM-killed the runtime (signal 9). NODE_OPTIONS raises the V8
-                  # heap so it actually uses the 8 GB container.
-                  memory: 8GB
+                  # Match the production limits from DEK-358 and leave room for native allocations.
+                  memory: 2GB
                   entrypoint: index.updater
                   execution-timeout: 600
                   service-account: ${{ secrets.YC_FUNCTION_SA_ID }}
                   environment: |
-                      NODE_OPTIONS=--max-old-space-size=7168
+                      NODE_OPTIONS=--max-old-space-size=1536
                   # AWS-креды S3 — из Lockbox scryfall-index-updater-runtime (SoT, DEK-63),
                   # НЕ из GitHub secrets: копия там протухла после ротации и версии функции
                   # уезжали с невалидной парой ключей (SignatureDoesNotMatch, DEK-193).
