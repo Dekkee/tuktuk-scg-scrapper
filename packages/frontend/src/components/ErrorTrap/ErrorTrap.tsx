@@ -4,7 +4,7 @@ import ErrorIcon from '../../icons/error.svg';
 
 import './ErrorTrap.scss';
 
-export interface Props {}
+export type Props = React.PropsWithChildren;
 
 interface State {
     error?: Error;
@@ -23,7 +23,7 @@ export class ErrorTrap extends React.PureComponent<Props, State> {
 
     onReloadClicked() {
         localStorage.setItem('config', JSON.stringify({}));
-        location.reload(true);
+        location.reload();
     }
 
     render() {
