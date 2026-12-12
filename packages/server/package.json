@@ -10,8 +10,8 @@
     },
     "dependencies": {
         "@tuktuk-scg-scrapper/common": "0.0.1",
-        "@types/async": "3.2.25",
-        "@types/lodash": "4.17.24",
+        "@types/async": "3.2.26",
+        "@types/lodash": "4.17.28",
         "async": "3.2.6",
         "cheerio": "1.2.0",
         "flexsearch": "0.8.212",

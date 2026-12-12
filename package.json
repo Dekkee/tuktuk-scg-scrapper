@@ -5,7 +5,7 @@
     "homepage": "https://scg.dekker.lol",
     "email": "dekker25@gmail.com",
     "engines": {
-        "node": ">=22.12"
+        "node": "^22.22.1 || ^24.0.0 || >=26.0.0"
     },
     "scripts": {
         "build": "npm run build --workspaces --if-present",
@@ -25,41 +25,41 @@
     "license": "MIT",
     "private": true,
     "dependencies": {
-        "@types/body-parser": "1.19.6",
+        "@types/body-parser": "2.2.0",
         "@types/compression": "1.8.1",
         "@types/cors": "2.8.19",
         "@types/express": "5.0.6",
         "@types/morgan": "1.9.10",
-        "axios": "1.17.0",
-        "body-parser": "2.2.2",
+        "axios": "1.22.0",
+        "body-parser": "2.4.0",
         "colors": "1.4.0",
-        "compression": "1.8.1",
+        "compression": "1.8.2",
         "cors": "2.8.6",
-        "express": "5.2.1",
+        "express": "5.3.0",
         "is-docker": "4.0.0",
-        "morgan": "1.11.0",
-        "pretty-bytes": "7.1.1",
+        "morgan": "1.12.1",
+        "pretty-bytes": "7.2.0",
         "progress": "2.0.3"
     },
     "devDependencies": {
-        "@aws-sdk/client-s3": "3.1067.0",
-        "@aws-sdk/lib-storage": "3.1067.0",
-        "@types/node": "25.9.3",
+        "@aws-sdk/client-s3": "3.1189.0",
+        "@aws-sdk/lib-storage": "3.1189.0",
+        "@types/node": "26.6.12",
         "async": "3.2.6",
-        "concurrently": "10.0.3",
+        "concurrently": "10.1.0",
         "cross-env": "10.1.0",
-        "esbuild": "0.28.1",
+        "esbuild": "0.28.2",
         "flexsearch": "0.8.212",
         "husky": "9.1.7",
-        "lint-staged": "17.0.7",
+        "lint-staged": "17.7.0",
         "nodemon": "3.1.14",
-        "prettier": "3.8.4",
-        "stream-chain": "4.2.5",
-        "stream-json": "3.4.0",
+        "prettier": "3.10.2",
+        "stream-chain": "4.4.2",
+        "stream-json": "3.9.0",
         "ts-node": "10.9.2",
         "typescript": "6.0.3",
-        "vitest": "4.1.8",
-        "yargs": "18.0.0"
+        "vitest": "5.1.2",
+        "yargs": "18.2.1"
     },
     "workspaces": [
         "packages/*"

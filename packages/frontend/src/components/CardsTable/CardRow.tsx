@@ -4,7 +4,7 @@ import cn from 'classnames';
 import './CardRow.scss';
 import { ParsedRow } from '../../../../common/Row';
 import { Price } from '../Price';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 
 export interface Props {
     card: ParsedRow;
