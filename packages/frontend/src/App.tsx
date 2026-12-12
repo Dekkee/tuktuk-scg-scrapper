@@ -5,10 +5,9 @@ import { Updater } from './pwa/updater';
 import { UpdateLabel, UpdateStatus } from './components/UpdateLabel';
 import { ErrorTrap } from './components/ErrorTrap';
 import { SearchList } from './layout/SearchList';
-import { RouterProvider } from 'react-router';
+import { createBrowserRouter, RouterProvider } from 'react-router';
 import { CardLayout } from './layout/CardLayout';
 import { SettingsProvider } from './layout/SettingsContext';
-import { createBrowserRouter } from 'react-router-dom';
 
 interface State {
     updateStatus: UpdateStatus;
