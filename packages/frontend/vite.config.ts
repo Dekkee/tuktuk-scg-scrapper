@@ -8,7 +8,7 @@ const PORT = 8083;
 
 export default defineConfig(({ mode }) => ({
     plugins: [
-        react(),
+        react({}),
         svgr({ svgrOptions: { exportType: 'default' }, include: '**/*.svg' }),
         VitePWA({
             registerType: 'prompt',
